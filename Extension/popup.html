@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8"> 
+  
+<style>
+    body { 
+      width: 300px; 
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Nicer font */
+      padding: 15px; 
+      margin: 0; /* Removes default body margin */
+    }
+    h1 { 
+      font-size: 18px; 
+      color: #2c3e50; 
+      margin-top: 0;    /* ⬆️ FIX: Removes space above title */
+      margin-bottom: 10px; 
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    #result { 
+      margin-top: 15px; 
+      font-size: 13px; 
+      line-height: 1.4; /* Makes text easier to read */
+      color: #444;
+    }
+    button { 
+      background: #3498db; 
+      color: white; 
+      border: none; 
+      padding: 12px; 
+      width: 100%; 
+      cursor: pointer; 
+      border-radius: 6px; 
+      font-weight: 600;
+    }
+    button:hover { background: #2980b9; }
+  </style>
+</head>
+<body>
+  <h1>🛡️ Guardian Agent</h1>
+  <p>Click to analyze this page.</p>
+  <button id="scanBtn">Scan Terms of Service</button>
+  <div id="result"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
